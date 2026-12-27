@@ -8,15 +8,15 @@
 Summary:	QtSpell - Spell checking for Qt text widgets
 Summary(pl.UTF-8):	QtSpell - sprawdzanie pisowni w widżetach tekstowych Qt
 Name:		qtspell
-Version:	1.0.1
+Version:	1.0.2
 Release:	1
 License:	GPL v3+
 Group:		Libraries
 #Source0Download: https://github.com/manisandro/qtspell/releases
 Source0:	https://github.com/manisandro/qtspell/archive/%{version}/%{name}-%{version}.tar.gz
-# Source0-md5:	3c6dda0a8b85e160b60c9fc7c00eddee
+# Source0-md5:	1b0fa4ffb622fc477cdc505ef95a788b
 URL:		https://github.com/manisandro/qtspell
-BuildRequires:	cmake >= 3.0
+BuildRequires:	cmake >= 3.5
 %{?with_apidocs:BuildRequires:	doxygen}
 BuildRequires:	enchant2-devel >= 2
 BuildRequires:	pkgconfig
@@ -218,12 +218,12 @@ rm -rf $RPM_BUILD_ROOT
 %files qt5 -f QtSpell-qt5.lang
 %defattr(644,root,root,755)
 %doc AUTHORS ChangeLog NEWS README.md
-%attr(755,root,root) %{_libdir}/libqtspell-qt5.so.*.*.*
-%attr(755,root,root) %ghost %{_libdir}/libqtspell-qt5.so.1
+%{_libdir}/libqtspell-qt5.so.*.*.*
+%ghost %{_libdir}/libqtspell-qt5.so.1
 
 %files qt5-devel
 %defattr(644,root,root,755)
-%attr(755,root,root) %{_libdir}/libqtspell-qt5.so
+%{_libdir}/libqtspell-qt5.so
 %{_includedir}/QtSpell-qt5
 %{_pkgconfigdir}/QtSpell-qt5.pc
 
@@ -244,12 +244,12 @@ rm -rf $RPM_BUILD_ROOT
 %files qt6 -f QtSpell-qt6.lang
 %defattr(644,root,root,755)
 %doc AUTHORS ChangeLog NEWS README.md
-%attr(755,root,root) %{_libdir}/libqtspell-qt6.so.*.*.*
-%attr(755,root,root) %ghost %{_libdir}/libqtspell-qt6.so.1
+%{_libdir}/libqtspell-qt6.so.*.*.*
+%ghost %{_libdir}/libqtspell-qt6.so.1
 
 %files qt6-devel
 %defattr(644,root,root,755)
-%attr(755,root,root) %{_libdir}/libqtspell-qt6.so
+%{_libdir}/libqtspell-qt6.so
 %{_includedir}/QtSpell-qt6
 %{_pkgconfigdir}/QtSpell-qt6.pc
 
