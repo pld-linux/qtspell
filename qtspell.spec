@@ -62,8 +62,8 @@ przy użyciu biblioteki sprawdzania pisowni enchant.
 Summary:	Header files for QtSpell-qt5 library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki QtSpell-qt5
 Group:		Development/Libraries
-Requires:	%{name}-qt5 = %{version}-%{release}
-Requires:	Qt5Core-devel >= 5
+Requires:	%{name}-qt5%{?_isa} = %{version}-%{release}
+Requires:	Qt5Core-devel%{?_isa} >= 5
 
 %description qt5-devel
 Header files for QtSpell-qt5 library.
@@ -75,7 +75,7 @@ Pliki nagłówkowe biblioteki QtSpell-qt5.
 Summary:	Static QtSpell-qt5 library
 Summary(pl.UTF-8):	Statyczna biblioteka QtSpell-qt5
 Group:		Development/Libraries
-Requires:	%{name}-qt5-devel = %{version}-%{release}
+Requires:	%{name}-qt5-devel%{?_isa} = %{version}-%{release}
 
 %description qt5-static
 Static QtSpell-qt5 library.
@@ -112,8 +112,8 @@ przy użyciu biblioteki sprawdzania pisowni enchant.
 Summary:	Header files for QtSpell-qt6 library
 Summary(pl.UTF-8):	Pliki nagłówkowe biblioteki QtSpell-qt6
 Group:		Development/Libraries
-Requires:	%{name}-qt6 = %{version}-%{release}
-Requires:	Qt6Core-devel >= 5
+Requires:	%{name}-qt6%{?_isa} = %{version}-%{release}
+Requires:	Qt6Core-devel%{?_isa} >= 5
 
 %description qt6-devel
 Header files for QtSpell-qt6 library.
@@ -125,7 +125,7 @@ Pliki nagłówkowe biblioteki QtSpell-qt6.
 Summary:	Static QtSpell-qt6 library
 Summary(pl.UTF-8):	Statyczna biblioteka QtSpell-qt6
 Group:		Development/Libraries
-Requires:	%{name}-qt6-devel = %{version}-%{release}
+Requires:	%{name}-qt6-devel%{?_isa} = %{version}-%{release}
 
 %description qt6-static
 Static QtSpell-qt6 library.
